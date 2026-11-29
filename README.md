@@ -1,6 +1,6 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Rowdies&weight=700&size=30&duration=4000&pause=1000&color=E6E1DE&background=00000000&center=true&vCenter=true&random=false&width=500&lines=Hello+World+%F0%9F%8D%84)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Rowdies&weight=700&size=30&duration=4000&pause=1000&color=E6E1DE&background=00000000&center=true&vCenter=true&random=false&width=500&lines=Hello+World)
 
 </div>
 
@@ -14,7 +14,7 @@ Sou um estudante de Ciência da computação apaixonado por tecnologia e movido 
 
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="22" height="22" align="absmiddle"> Cursando **Ciência da Computação** na UFOPA e formado em **Redes de Computadores** pelo IESPES
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="22" height="22" align="absmiddle"> Estou estudando React e React Native, e me interesso muito em desenvolvimento frontend, UI/UX e machine learning.
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e3/512.gif" width="22" height="22" align="absmiddle"> Adoro criar interfaces e visuais que contribuam para a comunidade
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e3/512.gif" width="22" height="22" align="absmiddle"> Acredito que tecnologia boa é tecnologia inclusiva
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3b8/512.gif" width="22" height="22" align="absmiddle"> Toco guitarra e adoro jogar
 
 <br>
