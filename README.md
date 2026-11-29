@@ -56,3 +56,4 @@ Sou um estudante de Ciência da computação apaixonado por tecnologia e movido 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-8C0007?style=for-the-badge&logo=linkedin&logoColor=E6E1DE)](https://www.linkedin.com/in/julliangemaque/)
 [![Discord](https://img.shields.io/badge/-lliannj-8C0007?style=for-the-badge&logo=discord&logoColor=E6E1DE)](https://discord.com/users/717162734776614916)
 
+ 
